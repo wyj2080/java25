@@ -1,0 +1,8 @@
+mybatis:
+  mapperLocations: classpath:mapper/*.xml
+spring:
+  application:
+    name: java25
+  #启用测试配置
+  profiles:
+    active: dev
