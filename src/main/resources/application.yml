@@ -11,3 +11,17 @@ spring:
     username: your_username
     password: your_password
     driver-class-name: com.mysql.cj.jdbc.Driver
+
+springdoc:
+  # OpenAPI JSON 数据接口地址（Knife4j 依赖它渲染页面，保持默认即可）
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+  swagger-ui:
+    enabled: false
+#http://127.0.0.1:8080/doc.html
+knife4j:
+  # 开启 Knife4j 增强功能（如接口排序、参数缓存等）
+  enable: true
+  # 生产环境建议设为 true 以屏蔽文档访问
+  production: false
