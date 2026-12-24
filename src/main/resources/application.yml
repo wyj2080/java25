@@ -6,3 +6,8 @@ spring:
   #启用测试配置
   profiles:
     active: dev
+  datasource:
+    url: jdbc:mysql://ip:3306/dbname?useUnicode=true&characterEncoding=utf8
+    username: your_username
+    password: your_password
+    driver-class-name: com.mysql.cj.jdbc.Driver
