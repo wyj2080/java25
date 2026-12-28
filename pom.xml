@@ -41,6 +41,12 @@
 			<artifactId>knife4j-openapi3-boot4-spring-boot-starter</artifactId>
 			<version>5.0.0</version>
 		</dependency>
+		<!--阿里巴巴fastjson2-->
+		<dependency>
+			<groupId>com.alibaba.fastjson2</groupId>
+			<artifactId>fastjson2</artifactId>
+			<version>2.0.67</version>
+		</dependency>
 		<!--mysql-connector-->
 		<dependency>
 			<groupId>com.mysql</groupId>
