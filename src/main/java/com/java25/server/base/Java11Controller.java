@@ -1,8 +1,9 @@
-package com.java25.server.java25;
+package com.java25.server.base;
 
 import com.alibaba.fastjson2.JSON;
 import com.alibaba.fastjson2.JSONObject;
 import io.swagger.v3.oas.annotations.tags.Tag;
+import jakarta.annotation.PreDestroy;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -29,6 +30,11 @@ import java.util.concurrent.Executors;
 public class Java11Controller {
     //并发client
     private final ExecutorService executorService = Executors.newFixedThreadPool(4);
+
+    @PreDestroy
+    public void destroy() {
+        executorService.shutdown();
+    }
 
     private final HttpClient httpClient = HttpClient.newBuilder()
             .version(HttpClient.Version.HTTP_2)
