@@ -31,7 +31,10 @@ public class Java12Controller {
      * 3. 统一 ARM64 架构底层代码库并内置 JMH 微基准测试套件，提升 CPU 调度与性能调优效率。
      */
 
-    @Operation(summary = "String 新增方法：indent() 缩进与 transform() 链式转换")
+    /**
+     * indent() 缩进与 transform() 链式转换
+     */
+    @Operation(summary = "String 新增方法")
     @GetMapping("/string")
     public Map<String, Object> stringDemo() {
         String rawText = "Java 11\nJava 12";
