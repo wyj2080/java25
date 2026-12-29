@@ -70,7 +70,6 @@ public class Java12Controller {
 
     /**
      * 拆2个流后合并
-     * 不太实用
      */
     @Operation(summary = "Collectors.teeing")
     @GetMapping("/teeing")
